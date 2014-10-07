@@ -20,7 +20,7 @@ clang and cmake were installed through Msys2/MinGW's pacman and are at standard 
 
 1. Make sure the path to clang.dll is in emacs' exec_path and shell PATH. Note that the emacs here is Windows native. Following is what is in my ```site-start.el```:
 
-   ```
+   ```el
    (setenv "PATH"
            (concat
             "C:\\alt\\msys32\\usr\\bin" ";"
