@@ -17,7 +17,7 @@ make -j 4
 
 1. Install irony-mode through MELPA. In ```.emacs.d``` directory, ```mkdir irony```, ```mkdir irony/bin```. ```cp``` the server executable built in last step to the bin directory just created.
 
-1. Make sure the path to clang.dll is in emacs' exec_path and shell PATH. Note that the emacs here is Windows native. This is what I did in my ```site-start.el```:
+1. Make sure the path to clang.dll is in emacs' exec_path and shell PATH. Note that the emacs here is Windows native. Following is what is in my ```site-start.el```:
 ```
 (setenv "PATH"
         (concat
