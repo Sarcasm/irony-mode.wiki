@@ -6,8 +6,6 @@ clang and cmake were installed through Msys2/MinGW's pacman and are at standard 
 
 1. Open a mingw{32, 64} shell. ```cd``` into the irony-mode ```server``` sub-directory, ```mkdir build``` as the project requires out of source build.
 
-1. Read this [issue](https://github.com/Sarcasm/irony-mode/issues/129). If it is not fixed yet then rename Commands.def to get the linker to work.
-
 1. The find module that comes with this project should be able to find libclang, which is called clang.dll in MinGW Packages.
 
    ```
