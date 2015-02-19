@@ -2,7 +2,7 @@ Configuration: Windows native Emacs, [Msys2](http://sourceforge.net/projects/msy
 
 clang and cmake were installed through Msys2/MinGW's pacman and are at standard locations. These are the steps taken to get irony-mode to work.
 
-1. Git clone irony-mode.
+1. `git clone irony-mode`
 
 1. Open a mingw{32, 64} shell. ```cd``` into the irony-mode ```server``` sub-directory, ```mkdir build``` as the project requires out of source build.
 
@@ -13,8 +13,13 @@ clang and cmake were installed through Msys2/MinGW's pacman and are at standard 
    cmake -G "MSYS Makefiles" ..
    make -j 4
    ```
+In case it finds the static `libclang.a`, also distributed with the `clang` package, and fails to build, you've to make it point to the `clang.dll` available in the `/mingw{32, 64}/bin` directory.
 
-1. Install irony-mode through MELPA. In ```.emacs.d``` directory, ```mkdir irony```, ```mkdir irony/bin```. ```cp``` the server executable built in last step to the bin directory just created.
+   ```
+   cmake -DLIBCLANG_LIBRARY=/mingw64/bin/clang.dll -G 'MSYS Makefiles' ..
+   ```
+
+1. Install irony-mode through MELPA. In ```.emacs.d``` directory, ```mkdir -p irony/bin```. ```cp``` the server executable built in last step to the bin directory just created.
 
 1. Make sure the path to clang.dll is in emacs' exec_path and shell PATH. Note that the emacs here is Windows native. Following is what is in my ```site-start.el```:
 
