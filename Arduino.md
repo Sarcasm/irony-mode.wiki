@@ -1,4 +1,4 @@
-# What is this page?
+## What is this page?
 This page gives you how to use irony-mode on arduino-mode.
 
 ## Prerequisite
@@ -39,5 +39,7 @@ That's it!
 
 After reboot your Emacs, you will see irony-mode's auto-complete function on arduino-mode.
 
-## Related package
+## C/C++ related package
 [irony-eldoc](https://github.com/ikirill/irony-eldoc) : eldoc support for irony-mode
+[company-c-headers](https://github.com/randomphrase/company-c-headers) : auto-complete support for header files
+[cpp-auto-include](https://github.com/syohex/emacs-cpp-auto-include) : insert include directive automatically
