@@ -5,11 +5,11 @@ The findings in this article are based on https://github.com/Sarcasm/irony-mode/
 In order to use Irony-Mode for completions for an MSVS 2015 project it is suggested to load emacs after establishing the MSVS environment. This can be done in a number of ways, but I convenient way is to create batch file along the lines of:
 
 ```
-echo "Establishing Visual Studio variables..."`
-call "c:\Program Files (x86)\Microsoft Visual Studio 14.0\VC/vcvarsall.bat" amd64`
+echo "Establishing Visual Studio variables..."
+call "c:\Program Files (x86)\Microsoft Visual Studio 14.0\VC/vcvarsall.bat" amd64
 
-echo "Running emacs..."`
-c:\emacs-24.5\bin\runemacs.exe`
+echo "Running emacs..."
+c:\emacs-24.5\bin\runemacs.exe
 ```
 
 After running this batch file, the environment variables needed by Clang are set up; these are variables such as the Windows SDK includes and MSVS includes, etc.
