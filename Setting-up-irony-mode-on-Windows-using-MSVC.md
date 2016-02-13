@@ -18,6 +18,7 @@ After running this batch file, the environment variables needed by Clang are set
 
 Now we need to supply the compiler options to Clang for completions. At the very least, you should have the following in your .clang_complete file:
 
+````
 -target
 i686-pc-windows-msvc
 -fms-extensions
