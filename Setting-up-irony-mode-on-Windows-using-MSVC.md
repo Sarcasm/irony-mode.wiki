@@ -43,4 +43,4 @@ However, that is not all. The chances are you are working with a project that ha
 /D_HAS_EXCEPTIONS=0
 ```
 
-All of the options that start with / are MSVS style options. The ones provided here are just an example, you should ideally replace all of them with whatever your project uses in MSVS.
+All of the options that start with / are MSVS style options. The ones provided here are just an example, you should ideally replace all of them with whatever your project uses in MSVS. Important to note is the use of `--driver-mode=cl` : this is mandatory if what follows are MSVC style options!
