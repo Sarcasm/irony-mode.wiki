@@ -12,6 +12,7 @@ echo "Running emacs..."
 c:\emacs-24.5\bin\runemacs.exe
 ```
 
+### TODO : Add section about the infamous Assertion issue
 After running this batch file, the environment variables needed by Clang are set up; these are variables such as the Windows SDK includes and MSVS includes, etc.
 
 ### .clang_complete
