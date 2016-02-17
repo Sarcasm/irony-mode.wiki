@@ -53,7 +53,7 @@ It is sometimes hard to track down. In my personal experience (3246251196) this 
 
 There is a hack available (I would prefer to see this as an option - ask Sarcasm about this). I would also prefer to quote a patch here, but for now:
 
-Open TUManager.cpp, and change
+Open TUManager.cpp (which will be in the downloaded irony-mode package), and change
 
     if (CINDEX_VERSION < 6) {
 to
