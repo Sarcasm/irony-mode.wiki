@@ -45,4 +45,29 @@ However, that is not all. The chances are you are working with a project that ha
 
 All of the options that start with / are MSVS style options. The ones provided here are just an example, you should ideally replace all of them with whatever your project uses in MSVS. Important to note is the use of `--driver-mode=cl` : this is mandatory if what follows are MSVC style options!
 
-### TODO : Add section about the infamous Assertion issue
+### I am getting a gosh darn Assertion!
+
+Yes, this is annoying...
+
+It is sometimes hard to track down. In my personal experience (3246251196) this is indicative of mal-configuration. That is, somewhere you have forgot to add an include or flag (even the most innocent of flags can cause an issue).
+
+There is a hack available (I would prefer to see this as an option - ask Sarcasm about this). I would also prefer to quote a patch here, but for now:
+
+Open TUManager.cpp, and change
+
+    if (CINDEX_VERSION < 6) {
+to
+
+    if (true) {
+
+This does mean slower completions but it will perhaps remove the assertion failure. If you are not working on a huge project it may be fine.
+
+Recompile irony-server.
+
+### .h files in MSVC are compiling as C mode!
+
+Recently I have discovered that if you use `driver-mode=cl` and you are using `.h` files in your C++ project then you must issue the `Tp` flag (not even the `TP` flag - as clang will not accept this variant). Also, it should be added at the bottom of the .clang_complete file. I.e. you cannot apply it after `--driver-mode=cl`.
+
+### More information
+
+For more information that covers everything in the WIKI, visit the already linked link: https://github.com/Sarcasm/irony-mode/issues/280
