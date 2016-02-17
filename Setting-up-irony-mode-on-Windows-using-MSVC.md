@@ -66,7 +66,7 @@ Recompile irony-server.
 
 ### .h files in MSVC are compiling as C mode!
 
-Recently I have discovered that if you use `driver-mode=cl` and you are using `.h` files in your C++ project then you must issue the `Tp` flag (not even the `TP` flag - as clang will not accept this variant). Also, it should be added at the bottom of the .clang_complete file. I.e. you cannot apply it after `--driver-mode=cl`.
+Recently I have discovered that if you use `driver-mode=cl` and you are using `.h` files in your C++ project then you must issue the `\Tp` flag (not even the `\TP` flag - as clang will not accept this variant) in order for those .h files to be seen as C++ code. Also, it should be added at the bottom of the .clang_complete file. I.e. you cannot apply it after `--driver-mode=cl`.
 
 ### More information
 
