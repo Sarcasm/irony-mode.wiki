@@ -47,6 +47,8 @@ However, that is not all. The chances are you are working with a project that ha
 
 All of the options that start with / are MSVS style options. The ones provided here are just an example, you should ideally replace all of them with whatever your project uses in MSVS. Important to note is the use of `--driver-mode=cl` : this is mandatory if what follows are MSVC style options!
 
+It is probably safest to use the lower case variant for any option that has an upper and lower case variant.
+
 ### I am getting a gosh darn Assertion!
 
 Yes, this is annoying...
