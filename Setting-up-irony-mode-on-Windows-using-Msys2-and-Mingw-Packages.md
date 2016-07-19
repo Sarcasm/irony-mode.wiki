@@ -2,7 +2,7 @@ Configuration: Windows native Emacs, [Msys2](http://sourceforge.net/projects/msy
 
 clang and cmake were installed through Msys2/MinGW's pacman and are at standard locations. These are the steps taken to get irony-mode to work.
 
-1. `git clone irony-mode`
+1. `git clone https://github.com/Sarcasm/irony-mode.git ~/irony-mode`
 
 1. Open a mingw{32, 64} shell. ```cd``` into the irony-mode ```server``` sub-directory, ```mkdir build``` as the project requires out of source build.
 
