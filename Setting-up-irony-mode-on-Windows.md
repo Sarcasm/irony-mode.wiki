@@ -2,7 +2,7 @@
 
 Two options for building the server binary are described here: Msys2, or natively using the Visual Studio compiler.
 
-## MSys2 Build
+### MSys2 Build
 
 Prerequisites: [Msys2](http://sourceforge.net/projects/msys2/), and MinGW packages.
 
@@ -39,7 +39,7 @@ In case it finds the static `libclang.a`, also distributed with the `clang` pack
                            exec-path))
    ```
 
-## Building using Visual studio
+### Building using Visual studio
 
 1. Install the native windows version of clang and cmake, choosing 32 bit or 64 bit versions as appropriate. Ensure that they're on the PATH (the installers will offer to do this for you). Verify at a fresh command prompt using `where libclang` and `cmake --help`
 
