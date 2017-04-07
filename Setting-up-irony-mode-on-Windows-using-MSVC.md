@@ -75,7 +75,3 @@ Recently I have discovered that if you use `driver-mode=cl` and you are using `.
 ### More information
 
 For more information that covers everything in the WIKI, visit the already linked link: https://github.com/Sarcasm/irony-mode/issues/280
-
-### Update: 04/2017
-
-I have noticed that with a large code base and the use of boost completion can be slow. Personally I have found that not executing clang_reparseTransationUnit on every call of TUManager::parse improves the speed of completions for me. Currently, I still disable PrecompiledPreamble (as suggested above in "I am getting a gosh darn Assertion!"), and I ensure that clang_reparseTranslationUnit does not get called at the latter stage of TUManager::parse().
