@@ -67,7 +67,7 @@ This guide assumes a Windows native version of emacs.
 
 1. Install irony-mode through MELPA.
 
-1. It appears that libclang (clang.dll) does not get the same default include paths as clang executables. ```clang++ -E -x c++ - -v < /dev/null``` will give you a list of the include paths that clang knows by default. Add them to .clang_complete if they are not already there so libclang knows them too.
+1. It appears that libclang (clang.dll) does not get the same default include paths as clang executables. ```clang++ -E -x c++ - -v < NUL``` will give you a list of the include paths that clang knows by default. Add them to .clang_complete if they are not already there so libclang knows them too.
 
 1. While last item might now give one great completion candidates, the more likely outcome is that one will cry over the delay (30+ seconds is common) in getting these suggestions. Read [issue #131](https://github.com/Sarcasm/irony-mode/issues/131) for the sordid details. The tl;dr is: ```(setq w32-pipe-read-delay 0)``` will take out the bulk of the delay and make Irony again a happy experience on Windows. I have not observed any deleterious effects from the new settings but there is no guarantee these settings won't break something else on one's system.
 
