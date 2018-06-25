@@ -34,7 +34,7 @@ and adding:
 `-G`
 `Visual Studio 14 2015 Win64`
 
-as two separate arguments.
+as two separate arguments to **'Irony Extra Cmake Args'**
 
 After that,
 
