@@ -1,3 +1,8 @@
+# Via Homebrew (Catalina, 2020)
+
+I had difficulties getting the irony-mode server to install (LibClang couldn't be found), and found that running `brew install llvm`
+(this can take a very long time to execute) and then inserting `-DCMAKE_PREFIX_PATH=/usr/local/opt/llvm` as the first argument of the first `cmake` command that appears in the Emacs minibuffer after executing `M-x irony-install-server` worked.
+
 # re-use Xcode libclang
 
 ## Download a pre-compiled package from llvm.org
